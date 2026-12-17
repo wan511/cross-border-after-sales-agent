@@ -1,0 +1,55 @@
+{
+  "orders": [
+    {
+      "order_number": "ORD-100001",
+      "customer_username": "customer_chen",
+      "merchant_username": "merchant_nova",
+      "status": "已发货",
+      "logistics_provider": "DHL",
+      "tracking_number": "DHL-TEST-100001",
+      "advice": "包裹已交给 DHL，建议在 24 小时后使用运单号查询最新物流轨迹。",
+      "items": [
+        { "product_name": "旅行收纳包", "quantity": 2 },
+        { "product_name": "65W 氮化镓充电器", "quantity": 1 }
+      ]
+    },
+    {
+      "order_number": "ORD-100002",
+      "customer_username": "customer_chen",
+      "merchant_username": "merchant_luna",
+      "status": "处理中",
+      "logistics_provider": "尚未分配",
+      "tracking_number": null,
+      "advice": "订单正在配货，发货后会生成物流公司和运单号。请在 1–2 个工作日后再次查询。",
+      "items": [
+        { "product_name": "降噪蓝牙耳机", "quantity": 1 },
+        { "product_name": "旅行收纳包", "quantity": 1 }
+      ]
+    },
+    {
+      "order_number": "ORD-100003",
+      "customer_username": "customer_liu",
+      "merchant_username": "merchant_nova",
+      "status": "已送达",
+      "logistics_provider": "FedEx",
+      "tracking_number": "FEDEX-TEST-100003",
+      "advice": "物流记录显示包裹已送达。如未收到包裹，请先向收件地址附近确认，再联系人工客服。",
+      "items": [
+        { "product_name": "智能保温杯", "quantity": 3 }
+      ]
+    },
+    {
+      "order_number": "ORD-100004",
+      "customer_username": "customer_liu",
+      "merchant_username": "merchant_luna",
+      "status": "处理中",
+      "logistics_provider": "尚未分配",
+      "tracking_number": null,
+      "advice": "订单正在备货，发货后会生成物流公司和运单号。请于 1–2 个工作日后再次查询。",
+      "items": [
+        { "product_name": "65W 氮化镓充电器", "quantity": 2 },
+        { "product_name": "降噪蓝牙耳机", "quantity": 2 }
+      ]
+    }
+  ]
+}
